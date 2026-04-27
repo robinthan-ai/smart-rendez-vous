@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Smart Rendez-vous</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#25D366">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📅</text></svg>">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons (for WhatsApp style icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <header class="app-header">
+        <h1>Smart Rendez-vous</h1>
+        <button id="btn-notifications" class="icon-btn" title="Activer les notifications"><i class="ph ph-bell"></i></button>
+    </header>
+
+    <main id="app-content">
+        <!-- Views will be injected here -->
+    </main>
+
+    <nav class="bottom-nav">
+        <button class="nav-btn active" data-tab="clients">
+            <i class="ph ph-users"></i>
+            <span>Clients</span>
+        </button>
+        <button class="nav-btn" data-tab="appointments">
+            <i class="ph ph-calendar-check"></i>
+            <span>RDV</span>
+        </button>
+        <button class="nav-btn" data-tab="payments">
+            <i class="ph ph-currency-circle-dollar"></i>
+            <span>Paiements</span>
+        </button>
+    </nav>
+
+    <!-- Floating Action Button -->
+    <button class="fab" id="main-fab">
+        <i class="ph ph-plus"></i>
+    </button>
+
+    <!-- Modal Container -->
+    <div id="modal-container" class="modal-container hidden">
+        <div class="modal-content" id="modal-body">
+            <!-- Modal forms will be injected here -->
+        </div>
+    </div>
+
+    <!-- Audio for alarm -->
+    <!-- Utilisation d'un son base64 court dans app.js pour éviter de bloquer -->
+
+    <script src="app.js"></script>
+</body>
+</html>
